@@ -82,19 +82,21 @@ while(char *p = foo() < other condition...)
 Otherwise on nested loops variables must be declare before the loop
     Example:
 
-`int temp1=0;`
-`int temp2 =0;`
-       `while (temp < range ){`
+int temp1=0;
 
-            `while(temp2 < range2){`
+int temp2 =0;
+       
+        while (temp < range ){
 
-                `temp2++;`
+            while(temp2 < range2){
 
-                `}`
+                temp2++;
 
-           `temp1++;`
+                }
 
-        `}`
+           temp1++;
+
+        }
 
 Initialize objects as variables, always before and close to is use.
 
