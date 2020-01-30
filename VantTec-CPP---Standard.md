@@ -171,19 +171,24 @@ Avoid extraneous white space in the following situations:
  ## COMMENTS
 
 Comments at the beginning of files
-/*
-@file :               file.cpp
-@date:              Thu Dec 26, 2019
-@date_modif:   Thu Dec 26, 2019
-@author:           name
-@e-mail:        
-@co-author:      (If multiple co-authors, write the name and e-mail of each one)
-@e-mail:
-@brief:
-@version:
- 
 
-*/
+    @file :        file.cpp
+
+    @date:         Thu Dec 26, 2019
+
+    @date_modif:   Thu Dec 26, 2019
+
+    @author:       name
+
+    @e-mail:        
+
+    @co-author:    (If multiple co-authors, write the name and e-mail of each one)
+
+    @e-mail:
+
+    @brief:
+    
+    @version:
 
 ### Class Comments
 Comment before class only if it not descriptive
