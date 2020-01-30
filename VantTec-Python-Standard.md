@@ -246,7 +246,7 @@ Comment before class only if it not descriptive
 
     */
 
-## MORE TIPS
+## More Tips
 One statement per line
 It is bad practice to have two disjointed statements on the same line of code
 
@@ -256,15 +256,33 @@ It is bad practice to have two disjointed statements on the same line of code
     if cond1 and cond2:
         # do something
 
-## Unpacking
-If you know the length of a list or tuple, you can assign names to its elements with unpacking. For example, since enumerate() will provide a tuple of two elements for each item in list:
 
+## Create a length-N list of the same thing
+Use the Python list * operator:
+
+    four_name = [None] * 4
+
+## Create a length-N list of lists
+Because lists are mutable, the * operator (as above) will create a list of N references to the same list, which is not likely what you want. Instead, use a list comprehension:
+
+    four_lists = [[] for_in xrange(4)]
+
+## Create a string from a list
+A common idiom for creating strings is to use str.join() on an empty string.
+
+    letter = ['s', 'p', 'a', 'm']
+    word = a.join(letter)
 
 ## Searching for an item in a collection
-
 Use sets or dictionaries instead of lists in cases where:
 * The collection will contain a large number of items
 * You will be repeatedly searching for items in the collection
 * You do not have duplicate items.
 
-    s = set([´s´])
+
+    s = set(['s', 'p', 'a', 'm'])
+
+    l = set(['s', 'p', 'a', 'm'])
+
+    return 'p' in s   #faster set search
+    return 'p' in l 
