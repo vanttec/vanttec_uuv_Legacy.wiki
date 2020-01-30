@@ -257,8 +257,6 @@ Just go to **File >> Preferences >> Settings >>** search for **Editor:Rulers** a
 
 `"editor.rulers": [80]`
 
-* Use `''.join()` instead of the normal concatenation `'hola' + 'mundo'`
-
 ### One statement per line
 It is bad practice to have two disjointed statements on the same line of code
 
