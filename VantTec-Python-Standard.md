@@ -205,17 +205,17 @@ Comments at the beginning of files
     
        ----------------------------------------------------------------------------------
 
-       @file :               file.cpp
+       @file: file.cpp
 
-       @date:              Thu Dec 26, 2019
+       @date: Thu Dec 26, 2019
   
-       @date_modif:   Thu Dec 26, 2019
+       @date_modif: Thu Dec 28, 2019
 
-       @author:           name
+       @author: name
 
        @e-mail:        
 
-       @co-author:      (If multiple co-authors, write the name and e-mail of each one)
+       @co-author: (If multiple co-authors, write the name and e-mail of each one)
 
        @e-mail:
 
@@ -239,9 +239,9 @@ Comment before class only if it not descriptive
 
        @brief:
 
-       @param     a[in]:  describe 
+       @param:   a[in]:  describe 
 
-               b[out]: describe
+                 b[out]: describe
  
       @return
       ---------------------------------------------------------
