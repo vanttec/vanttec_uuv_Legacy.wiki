@@ -194,6 +194,7 @@ Modules that are designed for use via from M import * should use the __all__ mec
 * Always use `self` for the first argument to instance methods
 * Always use `cls` for the first argument to class methods
     * More info about this [here](https://realpython.com/instance-class-and-static-methods-demystified/)
+* Function and method arguments should be named with a  **_leading_underscore_lowercase_and_more_underscores**
 
 
 
