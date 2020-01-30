@@ -4,7 +4,9 @@ _To create this code standard, we took in consideration the [Google C++ Style Gu
 
 _For recommendations and modifications, please refer to Pedro Sánchez, Roberto Mendivil or Sebastian Martinez_
 
-## PROJECT STRUCTURE
+***
+
+## Project Structure
 
 Every cpp project must have the next file structure:
 * include
@@ -13,7 +15,9 @@ Every cpp project must have the next file structure:
 * CMakeList.txt
 * README
 
-## OBJECT ORIENTED PROGRAMING CODE STRUCTURE
+***
+
+## Object Oriented Programming Code Structure
 
 Class methods are declared and developed on the same header file.
 
@@ -35,6 +39,8 @@ For Example, the file foo/src/bar/baz.h in project foo should have the following
 
 `#endif  // FOO_BAR_BAZ_H_`
 
+***
+
 ## Names and order of includes
 * Include headers in the following order: 
 * C System headers (std)
@@ -44,10 +50,13 @@ For Example, the file foo/src/bar/baz.h in project foo should have the following
 
 Separate each non-empty group with one blank line and sort them in alphabetical order.
 
+***
+
 ## Namespaces
 Do not use namespaces 
 (Can be used for global functions)
 
+***
 
 ## Variables
 
@@ -88,6 +97,8 @@ Otherwise on nested loops variables must be declare before the loop
         `}`
 
 Initialize objects as variables, always before and close to is use.
+
+***
 
 ## Naming
 
@@ -147,6 +158,7 @@ Example:
 
 `Example: const int kStatesNumber = 9;`
 
+***
 
 ## Macros
 Do not use MACROS !
@@ -166,56 +178,65 @@ Avoid extraneous white space in the following situations:
 `NO               Foo ( a[ 0 ] , ( x + y ) ) `
 
 
+***
 
-
- ## COMMENTS
+ ## Comments
 
 Comments at the beginning of files
 
-    @file :        file.cpp
+    /*
 
-    @date:         Thu Dec 26, 2019
+      @file :        file.cpp
 
-    @date_modif:   Thu Dec 26, 2019
+      @date:         Thu Dec 26, 2019
 
-    @author:       name
+      @date_modif:   Thu Dec 26, 2019
 
-    @e-mail:        
+      @author:       name
 
-    @co-author:    (If multiple co-authors, write the name and e-mail of each one)
+      @e-mail:        
 
-    @e-mail:
+      @co-author:    (If multiple co-authors, write the name and e-mail of each one)
 
-    @brief:
-    
-    @version:
+      @e-mail:
+
+      @brief:
+
+      @version:
+ 
+      */
 
 ### Class Comments
 Comment before class only if it not descriptive
 
 ### Functions Comments
+ 
+      /*
 
-    @name:
+      @name:
 
-    @brief:
+      @brief:
 
-    @param     a[in]:  describe 
+      @param     a[in]:  describe 
 
-               b[out]: describe
-    @return
+                 b[out]: describe
 
+      @return
+
+      */
 
 Other conveniences and notes 
 
 Number of characters per line : 80
 
+***
 
 ## Suggestions
 
 If you use Visual Studio Code as your code editor, you can add a vertical line into your screen, so you can see where your line should end.
-Just go to File >> Preferences >> Settings >> search for Editor:Rulers and in the json file just paste this:
+Just go to **File >> Preferences >> Settings >> search for Editor:Rulers** and in the json file just paste this:
 
-"editor.rulers": [80]
+`"editor.rulers": [80]`
 
 Now you have a nice vertical line
 
