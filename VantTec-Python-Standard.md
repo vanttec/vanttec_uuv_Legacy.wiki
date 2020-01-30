@@ -67,12 +67,6 @@ If the length of a line is larger than 80 characters, try to use a “space + ba
         file_2.write(file_1.read())
 However, there could be some exceptions, like when dealing with ROS Topics, paths or similar.
 
-### ~ PRO TIP ~
-If you use Visual Studio Code as your code editor, you can add a vertical line into your screen, so you can see where your line should end.
-Just go to **File >> Preferences >> Settings >>** search for **Editor:Rulers** and in the json file just paste this:
-
-`"editor.rulers": [80]`
-
 ### Line Break
 `# Yes: easy to match operators with operands`
 
@@ -123,9 +117,12 @@ Files using ASCII (in Python 2) or UTF-8 (in Python 3) should not have an encodi
     1. When importing a class from a class `from Class import MyClass`
 
 ***
+
 ## String quotes
 In Python, double-quoted strings and single-quoted strings are the same, however, double quotes will only be used when dealing with paths and topics (ROS).
+
 ***
+
 ## Whitespace in expressions and statements
 * Avoid extraneous whitespace in the following situations:
 
@@ -200,7 +197,7 @@ Modules that are designed for use via from M import * should use the __all__ mec
 
 
 
-## COMMENTS
+## Comments
 
 Comments at the beginning of files
 
@@ -227,7 +224,7 @@ Comments at the beginning of files
 
     */
 
-`
+
 ### Class Comments
 Comment before class only if it not descriptive
 
@@ -246,8 +243,18 @@ Comment before class only if it not descriptive
 
     */
 
+***
+
 ## More Tips
-One statement per line
+
+If you use Visual Studio Code as your code editor, you can add a vertical line into your screen, so you can see where your line should end.
+Just go to **File >> Preferences >> Settings >>** search for **Editor:Rulers** and in the json file just paste this:
+
+`"editor.rulers": [80]`
+
+* Use `''.join()` instead of the normal concatenation `'hola' + 'mundo'`
+
+### One statement per line
 It is bad practice to have two disjointed statements on the same line of code
 
     cond1 = <Complex comparison>
@@ -257,23 +264,23 @@ It is bad practice to have two disjointed statements on the same line of code
         # do something
 
 
-## Create a length-N list of the same thing
+### Create a length-N list of the same thing
 Use the Python list * operator:
 
     four_name = [None] * 4
 
-## Create a length-N list of lists
+### Create a length-N list of lists
 Because lists are mutable, the * operator (as above) will create a list of N references to the same list, which is not likely what you want. Instead, use a list comprehension:
 
     four_lists = [[] for_in xrange(4)]
 
-## Create a string from a list
+### Create a string from a list
 A common idiom for creating strings is to use str.join() on an empty string.
 
     letter = ['s', 'p', 'a', 'm']
     word = a.join(letter)
 
-## Searching for an item in a collection
+### Searching for an item in a collection
 Use sets or dictionaries instead of lists in cases where:
 * The collection will contain a large number of items
 * You will be repeatedly searching for items in the collection
