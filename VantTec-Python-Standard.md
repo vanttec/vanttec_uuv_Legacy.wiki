@@ -280,9 +280,9 @@ Use sets or dictionaries instead of lists in cases where:
 * You do not have duplicate items.
 
 
-    s = set(['s', 'p', 'a', 'm'])
+       s = set(['s', 'p', 'a', 'm'])
 
-    l = set(['s', 'p', 'a', 'm'])
+       l = set(['s', 'p', 'a', 'm'])
 
-    return 'p' in s   #faster set search
-    return 'p' in l 
+       return 'p' in s   #faster set search
+       return 'p' in l 
