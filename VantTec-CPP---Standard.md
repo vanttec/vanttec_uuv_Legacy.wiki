@@ -194,13 +194,16 @@ Comments at the beginning of files
 Comment before class only if it not descriptive
 
 ### Functions Comments
-/*
-@name:
-@brief:
-@param     a[in]:  describe 
-             b[out]: describe
-@return
-*/
+
+    @name:
+
+    @brief:
+
+    @param     a[in]:  describe 
+
+               b[out]: describe
+    @return
+
 
 Other conveniences and notes 
 
